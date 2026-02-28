@@ -1,0 +1,8 @@
+{
+  "type": "kenji-stack",
+  "version": "1.0",
+  "name": "demo-stack",
+  "skills": [
+    "torvalds/linux"
+  ]
+}
